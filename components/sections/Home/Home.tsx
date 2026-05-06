@@ -99,7 +99,7 @@ export default function Home() {
       {
         "@type": "Offer",
         name: "Early Bird",
-        price: "35",
+        price: "37.5",
         priceCurrency: "CHF",
         description: "Book via EventFrog",
       },
@@ -138,7 +138,7 @@ export default function Home() {
         },
         offers: {
           "@type": "Offer",
-          price: "35",
+          price: "37.5",
           priceCurrency: "CHF",
         },
       },
@@ -168,7 +168,7 @@ export default function Home() {
         },
         offers: {
           "@type": "Offer",
-          price: "35",
+          price: "37.5",
           priceCurrency: "CHF",
         },
       },
@@ -198,7 +198,7 @@ export default function Home() {
         },
         offers: {
           "@type": "Offer",
-          price: "35",
+          price: "37.5",
           priceCurrency: "CHF",
         },
       },
@@ -393,7 +393,7 @@ export default function Home() {
                   </a>
                   <br />
                   <a
-                    href="#danceroom"
+                    href="#about"
                     onClick={(e) => {
                       e.preventDefault();
                       const element =
@@ -408,7 +408,7 @@ export default function Home() {
                           top: offsetPosition,
                           behavior: "smooth",
                         });
-                        // Ouvrir la dernière carte (Private Coaching) après le scroll
+                        // Ouvrir la carte Private Coaching après le scroll
                         setTimeout(() => {
                           const privateCoachingCard = document.querySelector(
                             "#private-coaching button",

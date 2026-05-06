@@ -227,7 +227,7 @@ export default function Footer() {
               <span>{t.footer.facebook}</span>
             </a>
             <a
-              href="https://www.tiktok.com/@rdf_bachata_chanel84"
+              href="https://www.tiktok.com/@dance_with_me_bachata"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.socialLink}

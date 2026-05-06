@@ -152,7 +152,7 @@ export default function Contact() {
       "https://www.facebook.com/people/Wil-Tah/100012235066793/",
       "https://www.youtube.com/@RDF_Wil",
       "https://www.linkedin.com/in/wilfried-tah-54913a273/",
-      "https://www.tiktok.com/@rdf_bachata_chanel84",
+      "https://www.tiktok.com/@dance_with_me_bachata",
     ],
     location: [
       {
@@ -263,7 +263,7 @@ export default function Contact() {
                   </li>
                   <li>
                     <a
-                      href="https://www.tiktok.com/@rdf_bachata_chanel84"
+                      href="https://www.tiktok.com/@dance_with_me_bachata"
                       target="_blank"
                       rel="noopener noreferrer"
                       className={styles.contactLink}
@@ -466,8 +466,6 @@ export default function Contact() {
               </div>
             </article>
 
-            {/* PRIVATE COACHING */}
-
             {/* COLLABORATORS */}
             <article
               id="collaborators"
@@ -512,7 +510,7 @@ export default function Contact() {
                       https://christophetesconidev.com/en
                     </a>
                   </li>
-                  <li>
+                  {/* <li>
                     <a
                       href="https://www.instagram.com/domingolatinosg"
                       target="_blank"
@@ -522,7 +520,7 @@ export default function Contact() {
                       🎉 <strong>Domingo Latino</strong> 👉
                       https://www.instagram.com/domingolatinosg
                     </a>
-                  </li>
+                  </li> */}
                   <li>
                     <a
                       href="https://www.instagram.com/gartnerdjgalante"
@@ -534,7 +532,7 @@ export default function Contact() {
                       https://www.instagram.com/gartnerdjgalante
                     </a>
                   </li>
-                  <li>
+                  {/* <li>
                     <a
                       href="https://www.instagram.com/bachata.loca.events?igsh=MXZueW9jZzJnaWZxdQ=="
                       target="_blank"
@@ -544,7 +542,7 @@ export default function Contact() {
                       🐸 <strong>Bachata Loca Event</strong> 👉
                       https://www.instagram.com/bachata.loca.events
                     </a>
-                  </li>
+                  </li> */}
                 </ul>
               </div>
             </article>

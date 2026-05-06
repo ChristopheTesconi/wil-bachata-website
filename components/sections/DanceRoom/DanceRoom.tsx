@@ -1,11 +1,19 @@
 // DanceRoom.tsx
 "use client";
 
+import { useState, useRef, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import styles from "./DanceRoom.module.css";
 import { getDictionary, type Locale } from "@/lib/i18n";
 
 export default function DanceRoom() {
+  const [open, setOpen] = useState([false, false, false, false]);
+  const contentRefs = [
+    useRef<HTMLDivElement>(null),
+    useRef<HTMLDivElement>(null),
+    useRef<HTMLDivElement>(null),
+    useRef<HTMLDivElement>(null),
+  ];
   const pathname = usePathname();
 
   // Récupérer la locale actuelle
@@ -14,13 +22,22 @@ export default function DanceRoom() {
   // Charger les traductions
   const t = getDictionary(currentLocale);
 
-  // Message d'update en dur dans les 3 langues
-  const updateMessages: Record<Locale, string> = {
-    en: "Update in place. For more info, contact directly Coach Wil.",
-    de: "Update läuft. Für mehr Infos, kontaktiere Coach Wil direkt.",
-    fr: "Mise à jour en cours. Pour plus d'infos, contactez directement Coach Wil.",
+  const toggle = (index: number) => {
+    setOpen((prev) => {
+      const next = [...prev];
+      next[index] = !next[index];
+      return next;
+    });
   };
-  const updateMessage = updateMessages[currentLocale] || updateMessages.en;
+
+  useEffect(() => {
+    contentRefs.forEach((ref, i) => {
+      const el = ref.current;
+      if (el) {
+        el.style.maxHeight = open[i] ? el.scrollHeight + "px" : "0px";
+      }
+    });
+  }, [open]);
 
   if (!t || !t.home) {
     return null;
@@ -41,41 +58,40 @@ export default function DanceRoom() {
     offers: [
       {
         "@type": "Offer",
-        name: "Bachata Lab Pro Student",
+        name: "Student Membership",
         price: "110",
         priceCurrency: "CHF",
         description:
-          "4 flexible classes per month + RDF App Laboratorium access for students up to 26 years old",
+          "4 flexible classes per month for students under 27 years old. Extra classes: 25 CHF.",
         availability: "https://schema.org/InStock",
         url: "https://bachata-stgallen.ch",
       },
       {
         "@type": "Offer",
-        name: "Bachata Lab Pro Classic",
+        name: "Classic Membership",
+        price: "140",
+        priceCurrency: "CHF",
+        description: "4 flexible classes per month. Extra classes: 25 CHF.",
+        availability: "https://schema.org/InStock",
+        url: "https://bachata-stgallen.ch",
+      },
+      {
+        "@type": "Offer",
+        name: "Standard Membership",
         price: "150",
         priceCurrency: "CHF",
         description:
-          "5 Flexible Classes per month + RDF App + Salsa Ritmo Workshop and Party Pass",
+          "5 flexible classes per month + Salsa Ritmo Workshop and Party access. Extra classes: 20 CHF. Most popular plan.",
         availability: "https://schema.org/InStock",
         url: "https://bachata-stgallen.ch",
       },
       {
         "@type": "Offer",
-        name: "Bachata Lab Pro PartyBanger",
-        price: "190",
+        name: "VIP Membership",
+        price: "200",
         priceCurrency: "CHF",
         description:
-          "8 Flexible Classes + RDF App + Bachata Step Challenge Part 1 + Multiple Party Passes",
-        availability: "https://schema.org/InStock",
-        url: "https://bachata-stgallen.ch",
-      },
-      {
-        "@type": "Offer",
-        name: "Bachata Lab Pro VIP",
-        price: "240",
-        priceCurrency: "CHF",
-        description:
-          "Unlimited Classes + Full RDF App + Multiple Party Passes + Private Coaching",
+          "8 flexible classes per month + Full RDF App access (Laboratorium) + Salsa Ritmo Workshop & Party + 1 hour Private Class with Coach Wil + 1 extra Bachata Party in St. Gallen. Extra classes: 15 CHF. Only 5 spots available.",
         availability: "https://schema.org/InStock",
         url: "https://bachata-stgallen.ch",
       },
@@ -93,30 +109,21 @@ export default function DanceRoom() {
         <section className={styles.hero}>
           <h1>{t.danceroom.hero.title}</h1>
           <h2>{t.danceroom.hero.subtitle}</h2>
-          <p style={{ textAlign: "center", marginTop: "2rem" }}>
-            {updateMessage}
-          </p>
+          <p className={styles.intro}>{t.danceroom.hero.intro}</p>
+          <p className={styles.intro}>{t.danceroom.hero.limitedSpots}</p>
         </section>
 
-        {/* ============================================================ */}
-        {/* CARDS MEMBERSHIP - VERSION COMPLÈTE COMMENTÉE                 */}
-        {/* À réactiver quand les nouveaux tarifs/contenus seront prêts.  */}
-        {/* Si tu réactives ces blocs :                                   */}
-        {/*   - Réimporter useState, useRef, useEffect depuis "react"     */}
-        {/*   - Remettre const [open, setOpen] = useState([...])          */}
-        {/*   - Remettre les contentRefs                                  */}
-        {/*   - Remettre toggle() et useEffect()                          */}
-        {/* ============================================================ */}
-        {/*
+        {/* Cards Grid */}
         <section className={styles.cardsSection}>
           <div className={styles.cardsGrid}>
+            {/* Student Membership */}
             <article className={styles.card} aria-labelledby="student-title">
               <header className={styles.cardHeader} onClick={() => toggle(0)}>
                 <button
                   className={styles.toggleBtn}
                   aria-expanded={open[0]}
                   aria-controls="panel-student"
-                  aria-label="Toggle Pro Student"
+                  aria-label="Toggle Student Membership"
                   onClick={(e) => {
                     e.stopPropagation();
                     toggle(0);
@@ -127,7 +134,7 @@ export default function DanceRoom() {
                   </span>
                 </button>
                 <h3 id="student-title" className={styles.cardTitle}>
-                  {t.danceroom.proStudent.title}
+                  {t.danceroom.student.title}
                 </h3>
               </header>
               <div
@@ -138,24 +145,25 @@ export default function DanceRoom() {
                 ref={contentRefs[0]}
               >
                 <p className={styles.description}>
-                  {t.danceroom.proStudent.description}
+                  {t.danceroom.student.description}
                 </p>
                 <ul>
-                  {t.danceroom.proStudent.items.map((item, i) => (
+                  {t.danceroom.student.items.map((item, i) => (
                     <li key={i}>{item}</li>
                   ))}
                 </ul>
-                <p className={styles.price}>{t.danceroom.proStudent.price}</p>
+                <p className={styles.price}>{t.danceroom.student.price}</p>
               </div>
             </article>
 
+            {/* Classic Membership */}
             <article className={styles.card} aria-labelledby="classic-title">
               <header className={styles.cardHeader} onClick={() => toggle(1)}>
                 <button
                   className={styles.toggleBtn}
                   aria-expanded={open[1]}
                   aria-controls="panel-classic"
-                  aria-label="Toggle Pro Classic"
+                  aria-label="Toggle Classic Membership"
                   onClick={(e) => {
                     e.stopPropagation();
                     toggle(1);
@@ -166,7 +174,7 @@ export default function DanceRoom() {
                   </span>
                 </button>
                 <h3 id="classic-title" className={styles.cardTitle}>
-                  {t.danceroom.proClassic.title}
+                  {t.danceroom.classic.title}
                 </h3>
               </header>
               <div
@@ -177,24 +185,25 @@ export default function DanceRoom() {
                 ref={contentRefs[1]}
               >
                 <p className={styles.description}>
-                  {t.danceroom.proClassic.description}
+                  {t.danceroom.classic.description}
                 </p>
                 <ul>
-                  {t.danceroom.proClassic.items.map((item, i) => (
+                  {t.danceroom.classic.items.map((item, i) => (
                     <li key={i}>{item}</li>
                   ))}
                 </ul>
-                <p className={styles.price}>{t.danceroom.proClassic.price}</p>
+                <p className={styles.price}>{t.danceroom.classic.price}</p>
               </div>
             </article>
 
-            <article className={styles.card} aria-labelledby="party-title">
+            {/* Standard Membership */}
+            <article className={styles.card} aria-labelledby="standard-title">
               <header className={styles.cardHeader} onClick={() => toggle(2)}>
                 <button
                   className={styles.toggleBtn}
                   aria-expanded={open[2]}
-                  aria-controls="panel-party"
-                  aria-label="Toggle Pro PartyBanger"
+                  aria-controls="panel-standard"
+                  aria-label="Toggle Standard Membership"
                   onClick={(e) => {
                     e.stopPropagation();
                     toggle(2);
@@ -204,38 +213,37 @@ export default function DanceRoom() {
                     {open[2] ? "−" : "+"}
                   </span>
                 </button>
-                <h3 id="party-title" className={styles.cardTitle}>
-                  {t.danceroom.proPartyBanger.title}
+                <h3 id="standard-title" className={styles.cardTitle}>
+                  {t.danceroom.standard.title}
                 </h3>
               </header>
               <div
-                id="panel-party"
+                id="panel-standard"
                 role="region"
-                aria-labelledby="party-title"
+                aria-labelledby="standard-title"
                 className={styles.cardContent}
                 ref={contentRefs[2]}
               >
                 <p className={styles.description}>
-                  {t.danceroom.proPartyBanger.description}
+                  {t.danceroom.standard.description}
                 </p>
                 <ul>
-                  {t.danceroom.proPartyBanger.items.map((item, i) => (
+                  {t.danceroom.standard.items.map((item, i) => (
                     <li key={i}>{item}</li>
                   ))}
                 </ul>
-                <p className={styles.price}>
-                  {t.danceroom.proPartyBanger.price}
-                </p>
+                <p className={styles.price}>{t.danceroom.standard.price}</p>
               </div>
             </article>
 
+            {/* VIP Membership */}
             <article className={styles.card} aria-labelledby="vip-title">
               <header className={styles.cardHeader} onClick={() => toggle(3)}>
                 <button
                   className={styles.toggleBtn}
                   aria-expanded={open[3]}
                   aria-controls="panel-vip"
-                  aria-label="Toggle Pro VIP"
+                  aria-label="Toggle VIP Membership"
                   onClick={(e) => {
                     e.stopPropagation();
                     toggle(3);
@@ -246,7 +254,7 @@ export default function DanceRoom() {
                   </span>
                 </button>
                 <h3 id="vip-title" className={styles.cardTitle}>
-                  {t.danceroom.proVIP.title}
+                  {t.danceroom.vip.title}
                 </h3>
               </header>
               <div
@@ -257,17 +265,23 @@ export default function DanceRoom() {
                 ref={contentRefs[3]}
               >
                 <p className={styles.description}>
-                  {t.danceroom.proVIP.description}
+                  {t.danceroom.vip.description}
                 </p>
                 <ul>
-                  {t.danceroom.proVIP.items.map((item, i) => (
+                  {t.danceroom.vip.items.map((item, i) => (
                     <li key={i}>{item}</li>
                   ))}
                 </ul>
-                <p className={styles.price}>{t.danceroom.proVIP.price}</p>
+                <p className={styles.price}>{t.danceroom.vip.price}</p>
               </div>
             </article>
 
+            {/* ============================================================ */}
+            {/* GOOD TO KNOW - SECTION COMMENTÉE                              */}
+            {/* À réactiver si besoin (ajouter une 5ème entrée dans useState  */}
+            {/* et contentRefs, puis utiliser toggle(4) / contentRefs[4]).    */}
+            {/* ============================================================ */}
+            {/*
             <article className={styles.card} aria-labelledby="goodtoknow-title">
               <header className={styles.cardHeader} onClick={() => toggle(4)}>
                 <button
@@ -313,9 +327,9 @@ export default function DanceRoom() {
                 </p>
               </div>
             </article>
+            */}
           </div>
         </section>
-        */}
       </main>
     </>
   );

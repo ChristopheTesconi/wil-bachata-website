@@ -55,18 +55,19 @@
     "prices": {
       "title": "💳 Preise",
       "singleClass": "🎟 Einzelkurs (2h)",
-      "earlyBird": "Early Bird (via EventFrog): 35 CHF",
+      "earlyBird": "Early Bird (via EventFrog): 37.5 CHF",
       "atDoor": "An der Tür: 40 CHF (Bar oder TWINT)",
       "firstTimer": "Erstmals-Angebot:",
       "firstTimerEventfrog": "20 CHF via EventFrog",
       "firstTimerDoor": "25 CHF an der Tür",
       "membership": "⭐ Willst du mehr als 3x pro Monat kommen?",
       "membershipBenefit": "Mitgliedschaft gibt dir mehr für weniger.",
-      "membershipRange": "Bachata Lab Pro Mitgliedschaften beginnen bei 110 CHF bis zu 240 CHF / Monat, einschließlich:",
+      "membershipRange": "Bachata Lab Pro Mitgliedschaften beginnen bei 110 CHF bis zu 200 CHF / Monat, einschließlich:",
       "membershipIncludes": [
         "Mehrere Gruppenkurse",
         "Zugang zur RDF Bachata App (Solo-Training & Übung)",
-        "Party-Pässe & besondere Events"
+        "Party-Pässe & besondere Events",
+        "Privatstunden"
       ],
       "membershipLinkText": "Direkter Zugang zu:",
       "membershipLink": "Mitgliedschaft",
@@ -178,59 +179,45 @@
   },
   "danceroom": {
     "hero": {
-      "title": "Bachata Lab Pro Mitgliedschaft",
-      "subtitle": "Komplettes Tanzerlebnis, Lernen, Üben und Anwenden"
+      "title": "Mitgliedschaften",
+      "subtitle": "Komplettes Tanzerlebnis, Lernen, Üben und Anwenden",
+      "intro": "Alle Mitgliedschaften sind flexibel; du wählst jeden Monat selbst, an welchen Kursen du je nach Level teilnimmst.",
+      "limitedSpots": "Es ist nur eine begrenzte Anzahl an Mitgliedschaftsplätzen verfügbar."
     },
-    "proStudent": {
-      "title": "🎓 Bachata Lab Pro Student",
-      "description": "110 CHF / Monat (Studenten bis 26 Jahre)",
-      "items": [
-        "4 flexible Kurse pro Monat (wähle deine Tage)",
-        "RDF Bachata Fusion App – Laboratorium Zugang",
-        "Fokus auf Grundlagen, Solo-Praxis & Beständigkeit"
-      ],
+    "student": {
+      "title": "🎓 Student-Mitgliedschaft",
+      "description": "110 CHF / Monat (Für Studenten unter 27 Jahren)",
+      "items": ["4 flexible Kurse pro Monat", "Zusätzliche Kurse: 25 CHF"],
       "price": "💳 110 CHF / Monat"
     },
-    "proClassic": {
-      "title": "✨ Bachata Lab Pro Classic",
-      "description": "150 CHF / Monat",
+    "classic": {
+      "title": "✨ Classic-Mitgliedschaft",
+      "description": "140 CHF / Monat",
+      "items": ["4 flexible Kurse pro Monat", "Zusätzliche Kurse: 25 CHF"],
+      "price": "💳 140 CHF / Monat"
+    },
+    "standard": {
+      "title": "⭐ Standard-Mitgliedschaft",
+      "description": "150 CHF / Monat (Am beliebtesten)",
       "items": [
-        "5 flexible Kurse pro Monat (10 Stunden insgesamt)",
-        "RDF Bachata Fusion App – Laboratorium Zugang",
-        "1 Salsa Ritmo Workshop + Party Pass",
-        "Perfekte Balance zwischen Training, Übung & sozialem Tanzen"
+        "5 flexible Kurse pro Monat",
+        "Salsa Ritmo Workshop + Party-Zugang",
+        "Zusätzliche Kurse: 20 CHF"
       ],
       "price": "💳 150 CHF / Monat"
     },
-    "proPartyBanger": {
-      "title": "💥 Bachata Lab Pro PartyBanger",
-      "description": "190 CHF / Monat",
+    "vip": {
+      "title": "👑 VIP-Mitgliedschaft",
+      "description": "200 CHF / Monat (Nur 5 Plätze verfügbar)",
       "items": [
         "8 flexible Kurse pro Monat",
-        "RDF Bachata Fusion App – Laboratorium",
-        "Bachata Step Challenge – Teil 1",
-        "Party Pässe inklusive:",
-        "1× Salsa Ritmo (Workshop + Party)",
-        "1× Domingo Latino Party",
-        "1× Bachata Loca Party",
-        "Für Tänzer, die mehr Kurse, mehr Übung & mehr Socials wollen"
-      ],
-      "price": "💳 190 CHF / Monat"
-    },
-    "proVIP": {
-      "title": "👑 Bachata Lab Pro VIP",
-      "description": "240 CHF / Monat (Begrenzte Plätze)",
-      "items": [
-        "Unbegrenzte Kurse (trainiere so viel du willst)",
-        "RDF Bachata Fusion App: Laboratorium & Bachata Step Challenge Teil 1",
-        "Party Pässe inklusive:",
-        "Salsa Ritmo (Workshop + Party)",
-        "Domingo Latino (2 Party Pässe)",
-        "Bachata Loca (Workshop + Party)",
+        "Voller RDF App-Zugang (Laboratorium)",
+        "Salsa Ritmo Workshop + Party",
         "1 Stunde Privat-Coaching mit Coach Wil",
-        "Die vollständige Bachata-Erfahrung Training, Anleitung & Transformation"
+        "1 zusätzliche Bachata Party in St. Gallen",
+        "Zusätzliche Kurse: 15 CHF"
       ],
-      "price": "💳 240 CHF / Monat"
+      "price": "💳 200 CHF / Monat"
     },
     "goodToKnow": {
       "title": "⚠️ Gut zu wissen",
@@ -300,7 +287,7 @@
       "email": "📧 E-Mail: Rdfbachatafusion_wil@hotmail.com",
       "instagram": "📸 Instagram: @coach_wil_84",
       "facebook": "📘 Facebook: Wil Bachata",
-      "tiktok": "🎵 TikTok: @rdf_bachata_chanel84"
+      "tiktok": "🎵 TikTok: @dance_with_me_bachata"
     },
     "studioLocations": {
       "title": "🏢 Studio-Standorte",
