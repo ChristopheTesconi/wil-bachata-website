@@ -252,7 +252,7 @@
         },
         "package5": {
           "title": "Package of 5 Hours",
-          "nonMembersSolo": "Non-Members Solo: 72 CHF/hour",
+          "nonMembersSolo": "Non-Members Solo: 80 CHF/hour",
           "nonMembersCouple": "Non-Members Couple: 120 CHF/hour",
           "membersSolo": "Members Solo: 60 CHF/hour",
           "membersCouple": "Members Couple: 95 CHF/hour"
@@ -344,7 +344,7 @@
       "packages": {
         "package5Title": "📦 Package of 5 Hours",
         "package5NonMembersTitle": "Non-Members",
-        "package5NonMembersSolo": "Solo: 72 CHF/hour",
+        "package5NonMembersSolo": "Solo: 80 CHF/hour",
         "package5NonMembersCouple": "Couple: 120 CHF/hour",
         "package5MembersTitle": "Members",
         "package5MembersSolo": "Solo: 60 CHF/hour",
