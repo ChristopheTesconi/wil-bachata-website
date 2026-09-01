@@ -204,7 +204,7 @@ export default function Footer() {
               <i className="bi bi-whatsapp" aria-hidden="true"></i>
               <span>{t.footer.whatsapp}</span>
             </a>
-            <a
+            {/* <a
               href="https://www.instagram.com/coach_wil_84"
               target="_blank"
               rel="noopener noreferrer"
@@ -236,7 +236,7 @@ export default function Footer() {
             >
               <i className="bi bi-tiktok" aria-hidden="true"></i>
               <span>{t.footer.tiktok}</span>
-            </a>
+            </a> */}
             <a
               href="https://rdf-bachata-fusion.passion.io"
               target="_blank"
@@ -246,7 +246,7 @@ export default function Footer() {
               title="Download our app"
             >
               <i className="bi bi-phone" aria-hidden="true"></i>
-              <span>{t.footer.app}</span>
+              <span>RDF {t.footer.app}</span>
             </a>
             {/* <a
               href="https://eventfrog.ch/en/events.html?searchTerm=Bachata+Lab+St+gallen"
