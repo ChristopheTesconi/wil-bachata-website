@@ -1,4 +1,4 @@
-// Navbar.tsx de Wil 
+// Navbar.tsx de Wil
 "use client";
 
 import { useState, useEffect } from "react";
