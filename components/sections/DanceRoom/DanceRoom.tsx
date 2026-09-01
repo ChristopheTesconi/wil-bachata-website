@@ -214,6 +214,7 @@ export default function DanceRoom() {
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
+                    className={styles.internalLink}
                   >
                     {t.danceroom.vip.message}
                   </a>

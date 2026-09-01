@@ -463,7 +463,7 @@ export default function Home() {
                   href={t.home.bookings.eventfrogLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={styles.eventfrogLink}
+                  className={styles.internalLink}
                 >
                   {t.home.bookings.eventfrogLink}
                 </a>
