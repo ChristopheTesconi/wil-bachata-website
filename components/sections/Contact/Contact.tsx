@@ -241,36 +241,6 @@ export default function Contact() {
                       {t.contact.contactInfo.email}
                     </a>
                   </li>
-                  <li>
-                    <a
-                      href="https://www.instagram.com/coach_wil_84"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={styles.contactLink}
-                    >
-                      {t.contact.contactInfo.instagram}
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://www.facebook.com/people/Wil-Tah/100012235066793/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={styles.contactLink}
-                    >
-                      {t.contact.contactInfo.facebook}
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://www.tiktok.com/@dance_with_me_bachata"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={styles.contactLink}
-                    >
-                      {t.contact.contactInfo.tiktok}
-                    </a>
-                  </li>
                 </ul>
               </div>
             </article>
