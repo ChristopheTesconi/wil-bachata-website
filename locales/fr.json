@@ -50,25 +50,24 @@
           "✨ Cours spécial (Styling, Technique ou Artiste invité)",
           "✨ Suivi d'une pratique sociale de danse"
         ]
+      },
+      "sunday": {
+        "title": "📅 Pratique du dimanche avec Coach Wil",
+        "time": "Sur rendez-vous uniquement",
+        "points": [
+          "Improvisation",
+          "Pratique vidéo",
+          "Révision des cours",
+          "Astuces et conseils pour progresser sur la piste"
+        ]
       }
     },
     "prices": {
       "title": "💳 Tarifs",
       "singleClass": "🎟 Cours unique (2h)",
-      "earlyBird": "Early Bird (via EventFrog) : 37.5 CHF",
-      "atDoor": "À l'entrée : 40 CHF (Espèces ou TWINT)",
-      "firstTimer": "Offre première fois :",
-      "firstTimerEventfrog": "20 CHF via EventFrog",
-      "firstTimerDoor": "25 CHF à l'entrée",
-      "membership": "⭐ Vous voulez venir plus de 3 fois par mois ?",
-      "membershipBenefit": "L'adhésion vous donne plus pour moins.",
-      "membershipRange": "Les adhésions Bachata Lab Pro commencent à partir de 110 CHF jusqu'à 200 CHF / mois, incluant :",
-      "membershipIncludes": [
-        "Plusieurs cours en groupe",
-        "Accès à l'app RDF Bachata (entraînement solo & pratique)",
-        "Passes pour les soirées & événements spéciaux",
-        "Cours privés"
-      ],
+      "regularPrice": "Tarif normal — 40 CHF",
+      "firstTimer": "Première fois — 20 CHF",
+      "membershipTeaser": "L'adhésion vous donne plus pour moins • Consultez la section Adhésion pour en savoir plus.",
       "membershipLinkText": "Accès direct à :",
       "membershipLink": "Adhésion",
       "privateClassesLink": "Cours Privés"
@@ -190,12 +189,6 @@
       "items": ["4 cours flexibles par mois", "Cours supplémentaires : 25 CHF"],
       "price": "💳 110 CHF / mois"
     },
-    "classic": {
-      "title": "✨ Adhésion Classic",
-      "description": "140 CHF / mois",
-      "items": ["4 cours flexibles par mois", "Cours supplémentaires : 25 CHF"],
-      "price": "💳 140 CHF / mois"
-    },
     "standard": {
       "title": "⭐ Adhésion Standard",
       "description": "150 CHF / mois (La plus populaire)",
@@ -208,16 +201,7 @@
     },
     "vip": {
       "title": "👑 Adhésion VIP",
-      "description": "200 CHF / mois (5 places uniquement)",
-      "items": [
-        "8 cours flexibles par mois",
-        "Accès complet à l'app RDF (Laboratorium)",
-        "Atelier Salsa Ritmo + Party",
-        "1 heure de Cours Privé avec Coach Wil",
-        "1 Bachata Party supplémentaire à St. Gallen",
-        "Cours supplémentaires : 15 CHF"
-      ],
-      "price": "💳 200 CHF / mois"
+      "message": "Programme de trois mois disponible • contactez directement Coach Wil."
     },
     "goodToKnow": {
       "title": "⚠️ Bon à savoir",

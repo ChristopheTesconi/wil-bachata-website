@@ -50,25 +50,24 @@
           "✨ Special Class (Styling, Technique, or Guest Artist)",
           "✨ Followed by Social Dance Practice"
         ]
+      },
+      "sunday": {
+        "title": "📅 Sunday practice with Coach Wil",
+        "time": "By appointment only",
+        "points": [
+          "Improvisation",
+          "Video practice",
+          "Class review",
+          "Tips and tricks to get better on the dance floor"
+        ]
       }
     },
     "prices": {
       "title": "💳 Pricing",
-      "singleClass": "🎟 Single Class (2h)",
-      "earlyBird": "Early Bird (via EventFrog): 37.5 CHF",
-      "atDoor": "At the door: 40 CHF (Cash or TWINT)",
-      "firstTimer": "First-Timer Offer:",
-      "firstTimerEventfrog": "20 CHF via EventFrog",
-      "firstTimerDoor": "25 CHF at the door",
-      "membership": "⭐ Want to come more than 3 times per month?",
-      "membershipBenefit": "Membership gives you more for less.",
-      "membershipRange": "Bachata Lab Pro Memberships start from 110 CHF up to 200 CHF / month, including:",
-      "membershipIncludes": [
-        "Multiple group classes",
-        "Access to the RDF Bachata App (solo training & practice)",
-        "Party passes & special events",
-        "Private classes"
-      ],
+      "singleClass": "🎟 Single class (2h)",
+      "regularPrice": "Regular price — 40 CHF",
+      "firstTimer": "First timer — 20 CHF",
+      "membershipTeaser": "The membership gives you more for less • Visit the membership section to know more.",
       "membershipLinkText": "Direct access to:",
       "membershipLink": "Membership",
       "privateClassesLink": "Private Classes"
@@ -190,12 +189,6 @@
       "items": ["4 flexible classes per month", "Extra classes: 25 CHF"],
       "price": "💳 110 CHF / month"
     },
-    "classic": {
-      "title": "✨ Classic Membership",
-      "description": "140 CHF / month",
-      "items": ["4 flexible classes per month", "Extra classes: 25 CHF"],
-      "price": "💳 140 CHF / month"
-    },
     "standard": {
       "title": "⭐ Standard Membership",
       "description": "150 CHF / month (Most Popular)",
@@ -208,16 +201,7 @@
     },
     "vip": {
       "title": "👑 VIP Membership",
-      "description": "200 CHF / month (Only 5 spots available)",
-      "items": [
-        "8 flexible classes per month",
-        "Full RDF App access (Laboratorium)",
-        "Salsa Ritmo Workshop + Party",
-        "1 hour Private Class with Coach Wil",
-        "1 extra Bachata Party in St. Gallen",
-        "Extra classes: 15 CHF"
-      ],
-      "price": "💳 200 CHF / month"
+      "message": "Three-month program available • contact Coach Wil directly."
     },
     "goodToKnow": {
       "title": "⚠️ Good to know",

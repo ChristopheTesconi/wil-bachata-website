@@ -98,13 +98,6 @@ export default function Home() {
       },
       {
         "@type": "Offer",
-        name: "Early Bird",
-        price: "37.5",
-        priceCurrency: "CHF",
-        description: "Book via EventFrog",
-      },
-      {
-        "@type": "Offer",
         name: "At the Door",
         price: "40",
         priceCurrency: "CHF",
@@ -138,7 +131,7 @@ export default function Home() {
         },
         offers: {
           "@type": "Offer",
-          price: "37.5",
+          price: "40",
           priceCurrency: "CHF",
         },
       },
@@ -168,7 +161,7 @@ export default function Home() {
         },
         offers: {
           "@type": "Offer",
-          price: "37.5",
+          price: "40",
           priceCurrency: "CHF",
         },
       },
@@ -198,7 +191,7 @@ export default function Home() {
         },
         offers: {
           "@type": "Offer",
-          price: "37.5",
+          price: "40",
           priceCurrency: "CHF",
         },
       },
@@ -309,6 +302,17 @@ export default function Home() {
                     </ul>
                   </div>
                 </div>
+                <div className={styles.classItem}>
+                  <h4>{t.home.weeklyClasses.sunday.title}</h4>
+                  <p className={styles.time}>
+                    {t.home.weeklyClasses.sunday.time}
+                  </p>
+                  <ul>
+                    {t.home.weeklyClasses.sunday.points.map((point, i) => (
+                      <li key={i}>{point}</li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             </article>
 
@@ -344,27 +348,12 @@ export default function Home() {
                   {t.home.prices.singleClass}
                 </h4>
                 <ul>
-                  <li>{t.home.prices.earlyBird}</li>
-                  <li>{t.home.prices.atDoor}</li>
-                </ul>
-                <p>
-                  <strong>{t.home.prices.firstTimer}</strong>
-                </p>
-                <ul>
-                  <li>{t.home.prices.firstTimerEventfrog}</li>
-                  <li>{t.home.prices.firstTimerDoor}</li>
+                  <li>{t.home.prices.regularPrice}</li>
+                  <li>{t.home.prices.firstTimer}</li>
                 </ul>
                 <p className={styles.membershipHighlight}>
-                  {t.home.prices.membership}
-                  <br />
-                  {t.home.prices.membershipBenefit}
+                  {t.home.prices.membershipTeaser}
                 </p>
-                <p>{t.home.prices.membershipRange}</p>
-                <ul>
-                  {t.home.prices.membershipIncludes.map((item, i) => (
-                    <li key={i}>{item}</li>
-                  ))}
-                </ul>
                 <br />
                 <h4 className="directaccess">
                   {t.home.prices.membershipLinkText}
