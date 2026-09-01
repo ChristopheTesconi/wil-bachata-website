@@ -207,3 +207,20 @@
 .cardContent a:hover {
   color: #ffcc33;
 }
+
+.internalLink {
+  color: #ffcc33 !important;
+  text-decoration: none !important;
+  font-weight: 600;
+  display: inline-block;
+  vertical-align: top;
+  margin-top: 0.5rem;
+  transition:
+    color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.internalLink:hover {
+  color: #aa01ff !important;
+  transform: translateX(5px);
+}
