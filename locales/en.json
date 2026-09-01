@@ -201,7 +201,8 @@
     },
     "vip": {
       "title": "👑 VIP Membership",
-      "message": "Three-month program available • contact Coach Wil directly."
+      "message": "Three-month program available • contact Coach Wil directly.",
+      "whatsappMessage": "Hi Coach Wil, I'm interested in the VIP program."
     },
     "goodToKnow": {
       "title": "⚠️ Good to know",

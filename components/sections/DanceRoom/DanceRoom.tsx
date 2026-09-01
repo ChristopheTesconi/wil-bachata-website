@@ -6,6 +6,9 @@ import { usePathname } from "next/navigation";
 import styles from "./DanceRoom.module.css";
 import { getDictionary, type Locale } from "@/lib/i18n";
 
+// Numéro WhatsApp de Coach Wil (+41 77 493 40 18) au format wa.me
+const WHATSAPP_NUMBER = "41774934018";
+
 export default function DanceRoom() {
   const [open, setOpen] = useState([false, false, false]);
   const contentRefs = [
@@ -204,7 +207,17 @@ export default function DanceRoom() {
                 className={styles.cardContent}
                 ref={contentRefs[2]}
               >
-                <p className={styles.description}>{t.danceroom.vip.message}</p>
+                <p className={styles.description}>
+                  <a
+                    href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+                      t.danceroom.vip.whatsappMessage,
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {t.danceroom.vip.message}
+                  </a>
+                </p>
               </div>
             </article>
 

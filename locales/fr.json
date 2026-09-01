@@ -201,7 +201,8 @@
     },
     "vip": {
       "title": "👑 Adhésion VIP",
-      "message": "Programme de trois mois disponible • contactez directement Coach Wil."
+      "message": "Programme de trois mois disponible • contactez directement Coach Wil.",
+      "whatsappMessage": "Bonjour Coach Wil, je suis intéressé(e) par le programme VIP."
     },
     "goodToKnow": {
       "title": "⚠️ Bon à savoir",
