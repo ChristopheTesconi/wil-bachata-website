@@ -1,7 +1,7 @@
 // Home.tsx
 "use client";
 
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef, useEffect, type MouseEvent } from "react";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import styles from "./Home.module.css";
@@ -208,6 +208,21 @@ export default function Home() {
     );
   };
 
+  const scrollToDanceRoom = (e: MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    const element = document.getElementById("danceroom");
+    if (element) {
+      const navbarHeight = 120;
+      const elementPosition =
+        element.getBoundingClientRect().top + window.pageYOffset;
+      const offsetPosition = elementPosition - navbarHeight;
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: "smooth",
+      });
+    }
+  };
+
   return (
     <>
       <script
@@ -352,7 +367,13 @@ export default function Home() {
                   <li>{t.home.prices.firstTimer}</li>
                 </ul>
                 <p className={styles.membershipHighlight}>
-                  {t.home.prices.membershipTeaser}
+                  <a
+                    href="#danceroom"
+                    onClick={scrollToDanceRoom}
+                    className={styles.internalLink}
+                  >
+                    {t.home.prices.membershipTeaser}
+                  </a>
                 </p>
                 <br />
                 <h4 className="directaccess">
@@ -361,21 +382,7 @@ export default function Home() {
                 <p>
                   <a
                     href="#danceroom"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      const element = document.getElementById("danceroom");
-                      if (element) {
-                        const navbarHeight = 120;
-                        const elementPosition =
-                          element.getBoundingClientRect().top +
-                          window.pageYOffset;
-                        const offsetPosition = elementPosition - navbarHeight;
-                        window.scrollTo({
-                          top: offsetPosition,
-                          behavior: "smooth",
-                        });
-                      }
-                    }}
+                    onClick={scrollToDanceRoom}
                     className={styles.internalLink}
                   >
                     {t.home.prices.membershipLink}
