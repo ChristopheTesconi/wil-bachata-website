@@ -306,9 +306,9 @@ export default function Footer() {
           © {year} {t.footer.brand}. {t.footer.copyright}
           <br />
           <a
-            href="https://christophetesconidev.com/en"
+            href={`https://www.christophetesconidev.com/${currentLocale === "fr" ? "fr" : "en"}`}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="nofollow noopener noreferrer"
             className={styles.designCredit}
           >
             {t.footer.designCredit}
